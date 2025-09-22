@@ -5,8 +5,8 @@ import { useEffect, useState } from "react";
 
 export const Select = () => {
   // Forcing update of react component to make sure event listeners are attached
-  const [, updateState] = useState<object>();
-  useEffect(() => updateState({}), []);
+  // const [, updateState] = useState<object>();
+  // useEffect(() => updateState({}), []);
   
   const menuList = [{ label: "apple", value: "apple" }, { label: "orange", value: "orange" }, { label: "pear", value: "pear" }];
   
